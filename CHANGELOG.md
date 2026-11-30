@@ -3,6 +3,19 @@
 Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Dieser Abschnitt wird automatisch bei jedem Release aus den Commit-Messages
 erzeugt.
+## v0.0.15
+
+[compare changes](https://github.com/miggi92/hass-lebensmittelwarnung/compare/v0.0.14...v0.0.15)
+
+### 📚 Dokumentation
+
+- Changelog für v0.0.14 aktualisiert ([69424ff](https://github.com/miggi92/hass-lebensmittelwarnung/commit/69424ff))
+- Installationsanleitung auf Marketplace umgestellt ([01a418b](https://github.com/miggi92/hass-lebensmittelwarnung/commit/01a418b))
+
+### ⚙️ CI
+
+- Manifest-Version beim Release mit auf main committen ([ca5d039](https://github.com/miggi92/hass-lebensmittelwarnung/commit/ca5d039))
+
 ## v0.0.14
 
 [compare changes](https://github.com/miggi92/hass-lebensmittelwarnung/compare/v0.0.13...v0.0.14)
