@@ -10,6 +10,26 @@ Eintrag ergänzen – im selben PR, nicht als Nachtrag.
 
 ---
 
+## 2026-11-30 – Eigener User-Agent statt vorgetäuschtem Chrome
+
+**Entscheidung:** `USER_AGENT` in `const.py` ist
+`HomeAssistant-Lebensmittelwarnung (+<Repo-URL>)` statt eines
+Chrome-User-Agents.
+
+**Warum:** lebensmittelwarnung.de antwortete auf den Feed-Abruf mit
+`403 Forbidden`, Einträge blieben bei „Einrichtungsfehler, wird erneut
+versucht“ hängen. Nutzertest per `curl`: mit dem Chrome-User-Agent 403, mit
+dem curl-Default 200, im Browser ok. Der Server blockt also offenbar
+Browser-User-Agents ohne die dazugehörigen Browser-Header, nicht Skripte an
+sich.
+
+**Nicht „aufräumen“:** Nicht wieder auf einen Browser-User-Agent umstellen und
+auch nicht auf den aiohttp-Default zurückfallen (der hatte sporadische
+„Server disconnected“-Abbrüche, Grund für den ursprünglichen Chrome-UA).
+
+**Verworfen:** Vollständigen Browser-Header-Satz nachbauen – fragil, bricht
+beim nächsten Regelupdate des Servers wieder.
+
 ## 2026-10-02 – `feedparser` mit Untergrenze statt festem Pin
 
 **Entscheidung:** `manifest.json` verlangt `feedparser>=6.0.12` statt
