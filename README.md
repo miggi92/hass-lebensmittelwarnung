@@ -1,6 +1,6 @@
 # hass-lebensmittelwarnung
 
-[![Static Badge](https://img.shields.io/badge/HACS-Custom-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://github.com/hacs/integration)
+[![Static Badge](https://img.shields.io/badge/Marketplace-Default-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://github.com/hacs/integration)
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/miggi92/hass-lebensmittelwarnung/total?style=for-the-badge)
 ![GitHub Release](https://img.shields.io/github/v/release/miggi92/hass-lebensmittelwarnung?style=for-the-badge)
 ![GitHub License](https://img.shields.io/github/license/miggi92/hass-lebensmittelwarnung?style=for-the-badge)
@@ -14,13 +14,15 @@
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=miggi92&repository=hass-lebensmittelwarnung&category=Integration)
 
-### HACS (recommended)
+### Marketplace (recommended)
 
-1. Open HACS
-2. add this repository as a custom repository
-3. search for "Lebensmittelwarnung" in the HACS store
-4. install the integration
-5. restart Home Assistant
+1. Open `Settings` > `Marketplace`
+2. search for "Lebensmittelwarnung"
+3. install the integration
+4. restart Home Assistant
+
+On Home Assistant versions before 2026.11, which still use HACS, the steps are
+the same: open HACS and search for "Lebensmittelwarnung" there.
 
 ### Manual
 
