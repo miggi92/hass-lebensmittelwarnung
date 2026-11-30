@@ -3,6 +3,18 @@
 Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Dieser Abschnitt wird automatisch bei jedem Release aus den Commit-Messages
 erzeugt.
+## v0.0.14
+
+[compare changes](https://github.com/miggi92/hass-lebensmittelwarnung/compare/v0.0.13...v0.0.14)
+
+### 🐛 Bugfixes
+
+- Feed-Abruf mit eigenem User-Agent statt Chrome (403 Forbidden) ([5f7bf4b](https://github.com/miggi92/hass-lebensmittelwarnung/commit/5f7bf4b))
+
+### 📚 Dokumentation
+
+- Changelog für v0.0.13 aktualisiert ([de9bb46](https://github.com/miggi92/hass-lebensmittelwarnung/commit/de9bb46))
+
 ## v0.0.13
 
 [compare changes](https://github.com/miggi92/hass-lebensmittelwarnung/compare/v0.0.12...v0.0.13)
