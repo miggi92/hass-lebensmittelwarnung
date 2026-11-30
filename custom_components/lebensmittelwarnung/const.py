@@ -23,12 +23,14 @@ FEED_URL: Final = (
     "Functions/RssFeeds/rssnewsfeed_Alle_DE.xml?nn=314268"
 )
 
-# Ein Browser-User-Agent ist hier keine Kosmetik: der Government Site Builder
-# hinter lebensmittelwarnung.de bricht Anfragen mit dem aiohttp-Default
-# sporadisch mit "Server disconnected" ab.
+# Eigener, ehrlicher User-Agent – weder der aiohttp-Default (der Government
+# Site Builder bricht damit sporadisch mit "Server disconnected" ab) noch ein
+# vorgetäuschter Browser: einen Chrome-User-Agent ohne die übrigen
+# Browser-Header beantwortet der Server inzwischen mit 403 Forbidden.
+# Siehe decisions.md.
 USER_AGENT: Final = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/125.0 Safari/537.36"
+    "HomeAssistant-Lebensmittelwarnung "
+    "(+https://github.com/miggi92/hass-lebensmittelwarnung)"
 )
 
 # Schlüssel im Feed-URL -> Anzeigename

@@ -3,7 +3,7 @@
 Der Grund für eine eigene Image-Entity statt eines Template-Bild-Helfers:
 lebensmittelwarnung.de weist Anfragen mit dem aiohttp-Standard-User-Agent
 sporadisch mit "Server disconnected without sending a response" ab. Hier
-können wir Header setzen und bei Fehlschlag erneut versuchen.
+können wir Header setzen (eigener User-Agent, siehe `const.py`) und bei Fehlschlag erneut versuchen.
 """
 
 from __future__ import annotations
