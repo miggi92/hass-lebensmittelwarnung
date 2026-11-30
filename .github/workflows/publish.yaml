@@ -74,13 +74,15 @@ jobs:
 
           pnpm exec changelogen "${ARGS[@]}"
 
-      - name: 💾 Changelog committen
+      - name: 💾 Changelog und Manifest-Version committen
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add CHANGELOG.md
+          # manifest.json wurde oben schon per sed auf die Tag-Version gesetzt -
+          # mitcommitten, damit die Version im Repo zum letzten Release passt.
+          git add CHANGELOG.md custom_components/lebensmittelwarnung/manifest.json
           if ! git diff --cached --quiet; then
-            git commit -m "docs: Changelog für ${{ steps.tag.outputs.value }} aktualisiert"
+            git commit -m "docs: Changelog und Version für ${{ steps.tag.outputs.value }} aktualisiert"
             git push origin HEAD:main
           fi
 

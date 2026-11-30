@@ -10,16 +10,18 @@ Der komplette Release-Ablauf ist automatisiert, nichts davon von Hand anfassen:
      wird per `sed` auf die Tag-Version gesetzt.
    - Die Integration wird gezippt und ans Release angehängt.
    - `changelogen` generiert den neuen Abschnitt in `CHANGELOG.md` für den
-     Bereich seit dem letzten Tag und committet ihn direkt auf `main`.
+     Bereich seit dem letzten Tag. Changelog und die angepasste
+     `manifest.json` werden zusammen direkt auf `main` committet – die
+     `version` im Repo entspricht danach also immer dem letzten Release.
    - Die Release-Beschreibung wird aus genau diesem Changelog-Abschnitt
      befüllt.
 
 **Wichtig für Änderungen/PRs:**
 
 - `version` in `manifest.json` NICHT manuell hochzählen – das passiert erst
-  beim tatsächlichen Release aus dem Tag. Ein manueller Bump in einem
-  Feature-PR ist überflüssig und kann beim nächsten Release wieder
-  überschrieben werden.
+  beim tatsächlichen Release aus dem Tag (und wird dann auch im Repo
+  nachgezogen). Ein manueller Bump in einem Feature-PR ist überflüssig und
+  wird beim nächsten Release überschrieben.
 - `CHANGELOG.md` NICHT manuell editieren – wird ausschließlich vom
   Publish-Workflow geschrieben.
 - Ob eine Änderung als `feat`/`fix`/... committet wird, entscheidet, in

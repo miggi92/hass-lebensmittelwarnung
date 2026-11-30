@@ -10,6 +10,24 @@ Eintrag ergänzen – im selben PR, nicht als Nachtrag.
 
 ---
 
+## 2026-11-30 – Publish-Workflow committet die Manifest-Version mit
+
+**Entscheidung:** Der `Publish`-Workflow committet beim Release neben
+`CHANGELOG.md` auch die per `sed` gesetzte `manifest.json` auf `main`.
+Einmalig wurde die Version im Repo von `0.0.9` auf `0.0.14` (letztes Release)
+nachgezogen.
+
+**Warum:** Bisher stand die Version nur in der Release-Zip richtig, im Repo
+blieb sie seit 0.0.9 stehen – verwirrend beim Blick ins Repo. Ein manueller
+Bump wäre gegen die Regel in `release.md` gewesen und hätte bei abweichender
+nächster Version falsch gestanden.
+
+**Weiterhin gilt:** Nicht von Hand hochzählen – der Wert im Repo ist immer
+der des *letzten* Releases, nicht der kommenden Version.
+
+**Verworfen:** Manuell auf die geplante nächste Version setzen; `zip_release`
+abschaffen und HACS/Marketplace direkt aus dem Repo laden lassen.
+
 ## 2026-11-30 – Eigener User-Agent statt vorgetäuschtem Chrome
 
 **Entscheidung:** `USER_AGENT` in `const.py` ist
